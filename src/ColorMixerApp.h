@@ -10,11 +10,10 @@
 #include <QtCore/QVector>
 #include <QtCore/QParallelAnimationGroup>
 
-// 向前声明，避免在头文件中包含不必要的头文件
 class QMouseEvent;
 
 class ColorMixerApp : public QWidget {
-    Q_OBJECT // 宏，用于支持 Qt 的信号和槽机制
+    Q_OBJECT
 
 public:
     ColorMixerApp(QWidget *parent = nullptr);
@@ -49,4 +48,4 @@ private:
     QParallelAnimationGroup* m_animGroup;
 };
 
-#endif // COLORMIXERAPP_H
+#endif

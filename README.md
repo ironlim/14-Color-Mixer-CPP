@@ -1,24 +1,12 @@
-# 14-Color-Mixer-C-
-Real-time Color Mixer (C++)
-A real-time color mixing utility for Windows, built with C++ and the Qt 6 framework.
+how it work:
+simple c++17 color mixer app made with qt6 on windows.
+it got 14 base colors (red, orange, yellow, green, blue, purple, pink, brown, gray, black etc) each with a slider.
+when u drag any slider it mix all the colors together in real time using weighted average and show the result hex code.
+u can also click the hex code to copy it.
 
-Environment
-OS: Windows
-
-Framework: Qt 6 (Core, Gui, Widgets)
-
-Build Tool: CMake 3.16+
-
-Compiler: C++17 support is required
-
-How to Build
-1.Create a build directory: mkdir build then cd build
-
-2.Run CMake to configure the project: cmake .. (Note: Ensure that CMake can find your Qt 6 installation path.)
-
-3.Compile the project: cmake --build . (After a successful compilation, the executable 14-ColorMixer.exe will be located in the build directory.)
-
-Tech Stack
-This project is written in C++17 and uses the Qt 6 framework for its graphical user interface.
-
-The core color mixing functionality is achieved by a simple weighted average calculation.
+how to build:
+need qt6 (core, gui, widgets) and cmake 3.16+.
+mkdir build && cd build
+cmake ..
+cmake --build .
+output is 14-ColorMixer.exe inside build folder.

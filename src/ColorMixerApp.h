@@ -25,7 +25,6 @@ protected:
 private slots:
     void updateColors();
     void showAboutDialog();
-    void openInstagram();
 
 private:
     void initUI();
@@ -44,7 +43,6 @@ private:
     QLabel* m_mixedHexLabel;
     QLabel* m_bgTextLabel;
     QPushButton* m_aboutButton;
-    QPushButton* m_instaButton;
     QParallelAnimationGroup* m_animGroup;
 };
 

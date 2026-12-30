@@ -2,8 +2,6 @@
 #include <QtWidgets/QVBoxLayout>
 #include <QtGui/QFont>
 #include <QtGui/QClipboard>
-#include <QtGui/QDesktopServices>
-#include <QtCore/QUrl>
 #include <QtCore/QPropertyAnimation>
 #include <QtCore/QEasingCurve>
 #include <QtWidgets/QApplication>
@@ -94,10 +92,6 @@ void ColorMixerApp::initUI() {
     m_aboutButton = new QPushButton("About", this);
     m_aboutButton->setGeometry(926, 16, 100, 30);
     connect(m_aboutButton, &QPushButton::clicked, this, &ColorMixerApp::showAboutDialog);
-
-    m_instaButton = new QPushButton("Instagram", this);
-    m_instaButton->setGeometry(810, 16, 100, 30);
-    connect(m_instaButton, &QPushButton::clicked, this, &ColorMixerApp::openInstagram);
 
     updateColors();
 }
@@ -198,7 +192,7 @@ void ColorMixerApp::showAboutDialog() {
 
     QVBoxLayout* layout = new QVBoxLayout(&dialog);
     
-    QLabel* about_label = new QLabel("This is a Color Mixer App\nCreated by Ironlim_666\nCopyright © 2025 IronLim. All Rights Reserved.", &dialog);
+    QLabel* about_label = new QLabel("14-Color Mixer\njust a small test project made by ironlim\nnothing serious, feel free to mess around with it", &dialog);
     about_label->setAlignment(Qt::AlignCenter);
     
     QPushButton* close_button = new QPushButton("Close", &dialog);
@@ -209,8 +203,4 @@ void ColorMixerApp::showAboutDialog() {
     
     dialog.setLayout(layout);
     dialog.exec();
-}
-
-void ColorMixerApp::openInstagram() {
-    QDesktopServices::openUrl(QUrl("https://www.instagram.com/ironlim_666/"));
 }

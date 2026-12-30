@@ -16,7 +16,6 @@ ColorMixerApp::ColorMixerApp(QWidget *parent)
 }
 
 ColorMixerApp::~ColorMixerApp() {
-    // Qt 的父子对象模型会自动处理大部分内存释放
 }
 
 void ColorMixerApp::initUI() {
